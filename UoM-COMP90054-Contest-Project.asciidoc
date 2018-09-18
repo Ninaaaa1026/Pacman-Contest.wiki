@@ -1,7 +1,7 @@
 This Wiki can be used as external documentation to the project.
 
 
-- [AI Method 1](jinnanl/comp90054-pacman/wikis/AI-Method-1---Main-Computational-Approach)
+- [AI Method 1](\jinnanl/comp90054-pacman/wikis/AI-Method-1---Main-Computational-Approach\)
 
 - [AI Method 2](jinnanl/comp90054-pacman/wikis/AI-Method-2---Main-Computational-Approach)
 
