@@ -9,7 +9,7 @@ This Wiki can be used as external documentation to the project.
 
 - [Offense](jinnanl/comp90054-pacman/wikis/Offense/)
 
-- [Defense](jinnanl/comp90054-pacman/wikis/Defense/
+- [Defense](jinnanl/comp90054-pacman/wikis/Defense/)
 
 you can structure your wiki pages in many different sections. The above is just one example.
 Team Members  
