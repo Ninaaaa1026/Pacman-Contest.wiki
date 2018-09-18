@@ -3,9 +3,9 @@ This Wiki can be used as external documentation to the project.
 This Wiki can be used as external documentation to the project.
 
 
-- [AI Method 1](/AI Method 1/)
+- [AI Method 1](/gitlab.eng.unimelb.edu.au/jinnanl/comp90054-pacman/wikis/Ai-method-1/)
 
-- [AI Method 2](/AI Method 2/)
+- [AI Method 2](/gitlab.eng.unimelb.edu.au/jinnanl/comp90054-pacman/wikis/Ai-method-2/)
 
 - [Offense](jinnanl/comp90054-pacman/wikis/Offense---Main-Computational-Approach)
 
