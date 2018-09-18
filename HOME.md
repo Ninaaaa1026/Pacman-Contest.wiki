@@ -3,13 +3,13 @@ This Wiki can be used as external documentation to the project.
 This Wiki can be used as external documentation to the project.
 
 
-- [AI Method 1](/gitlab.eng.unimelb.edu.au/jinnanl/comp90054-pacman/wikis/Ai-method-1/)
+- [AI Method 1](jinnanl/comp90054-pacman/wikis/Ai-method-1/)
 
-- [AI Method 2](/gitlab.eng.unimelb.edu.au/jinnanl/comp90054-pacman/wikis/Ai-method-2/)
+- [AI Method 2](jinnanl/comp90054-pacman/wikis/Ai-method-2/)
 
-- [Offense](jinnanl/comp90054-pacman/wikis/Offense---Main-Computational-Approach)
+- [Offense](jinnanl/comp90054-pacman/wikis/Offense/)
 
-- [Defense](jinnanl/comp90054-pacman/wikis/Defense---Main-Computational-Approach)
+- [Defense](jinnanl/comp90054-pacman/wikis/Defense/
 
 you can structure your wiki pages in many different sections. The above is just one example.
 Team Members  
