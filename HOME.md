@@ -7,9 +7,9 @@ This Wiki can be used as external documentation to the project.
 
 - [AI Method 2](AI method 2)
 
-- [Offense](jinnanl/comp90054-pacman/wikis/Offense/)
+- [Offense](Offense)
 
-- [Defense](jinnanl/comp90054-pacman/wikis/Defense/)
+- [Defense](Defense)
 
 you can structure your wiki pages in many different sections. The above is just one example.
 Team Members  
