@@ -1,13 +1,13 @@
 This Wiki can be used as external documentation to the project.
 
 
-- [AI Method 1](/nlipovetzky/comp90054-pacman/wikis/AI%20Method%201/)
+- [AI Method 1](jinnanl/comp90054-pacman/wikis/AI-Method-1---Main-Computational-Approach)
 
-- [AI Method 2](/nlipovetzky/comp90054-pacman/wikis/AI%20Method%202/)
+- [AI Method 2](jinnanl/comp90054-pacman/wikis/AI-Method-2---Main-Computational-Approach)
 
-- [Offense](/nlipovetzky/comp90054-pacman/wikis/Offense/)
+- [Offense](jinnanl/comp90054-pacman/wikis/Offense---Main-Computational-Approach)
 
-- [Defense](/nlipovetzky/comp90054-pacman/wikis/Defense/)
+- [Defense](jinnanl/comp90054-pacman/wikis/Defense---Main-Computational-Approach)
 
 you can structure your wiki pages in many different sections. The above is just one example.
 Team Members  
