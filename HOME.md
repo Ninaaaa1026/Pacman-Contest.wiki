@@ -1,7 +1,7 @@
 # UoM COMP90054 Contest Project
 
 
-This Wiki can be used as external documentation to the project.
+This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
 - [AI Method 1](AI method 1)
 
@@ -11,25 +11,22 @@ This Wiki can be used as external documentation to the project.
 
 - [Defense](Defense)
 
-you can structure your wiki pages in many different sections. The above is just one example.
 
 
 # Youtube presentation
 
 
-![Sample Video](https://www.youtube.com/embed/enMumwvLAug)
-
+![One Punch's Video](https://www.youtube.com/embed/enMumwvLAug)
 
 
 
 ## Team Members
 
-
-List here the full name, email, and student number for each member of the team:
+One Punch is the team who conducts this project. There are three members in this team:
 
 - Jinnan Li - jinnan.li@student.unimelb.edu.au - 975506
 
-- Shiqi Wang - @student.unimelb.edu.au - 878547
+- Shiqi Wang - shiqiw4@student.unimelb.edu.au - 878547
 
-- Yizhou Wang - @student.unimelb.edu.au - 669026
+- Yizhou Wang - yizhouw1@student.unimelb.edu.au - 669026
 
