@@ -1,11 +1,10 @@
 # UoM COMP90054 Contest Project
-
-
 This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
-- [AI Method 1](AI method 1)
+- [Approximate Q method]
 
-- [AI Method 2](AI method 2)
+
+- [A Star method]
 
 - [Offense](Offense)
 
