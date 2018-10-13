@@ -30,8 +30,8 @@ The video link below indicates the action made by the combination of Approximate
 [ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
 
 ## Experiment
-|Ranking|Score|Use Heuristic|
-|78|
+| Ranking | Score | Use Heuristic |
+| ------- | ----- | ------------- |
 
 # Youtube presentation
 ![One Punch's Video]()
