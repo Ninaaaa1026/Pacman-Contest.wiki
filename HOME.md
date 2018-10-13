@@ -12,7 +12,7 @@ Now, it is the time to talk about the reason why we are using in this project. T
 3. It inherits the characteristics of Q-learning.
 The formula is appended below:
 <div align=center><img width="400" height="45" src="/uploads/0b0d5d7ccb87d9762722240462f27749/Screen_Shot_2018-10-13_at_17.06.46_PM.png"/></div>
-The Q is replaced by the weight vector *w* and feature vector *f*, for example, in our project, 'chaseEnemyValue', 'capsuleValue', 'successorScore' and so on are the features we decide to choose after several trials. The weight will be updated for each state and the best action will be selected for the pacman agent. 
+The Q is replaced by the weight vector *w* and feature vector *f*, for example, in our project, `chaseEnemyValue`, `capsuleValue`, `successorScore` and so on are the features we decide to choose after several trials. The weight will be updated for each state and the best action will be selected for the pacman agent. 
 
 - [A\* method](https://en.wikipedia.org/wiki/A*_search_algorithm)
 
