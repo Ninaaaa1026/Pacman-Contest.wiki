@@ -2,7 +2,8 @@
 This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
 - [ApproximateQ method](Approximateq method)
-The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. ![](http://latex.codecogs.com/gif.latex?\Q ( s , a ) \leftarrow Q ( s , a ) + \alpha \left[ r + \gamma \max _ { a ^ { \prime } } Q \left( s ^ { \prime } , a ^ { \prime } \right) - Q ( s , a ) \right]})
+The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. 
+![](http://latex.codecogs.com/gif.latex?\\Q ( s , a ) \leftarrow Q ( s , a ) + \alpha \left[ r + \gamma \max _ { a ^ { \prime } } Q \left( s ^ { \prime } , a ^ { \prime } \right) - Q ( s , a ) \right]})
 
 
 - [A Star method]
