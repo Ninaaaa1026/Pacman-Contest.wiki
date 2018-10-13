@@ -30,9 +30,10 @@ The video link below indicates the action made by the combination of Approximate
 [ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
 
 ## Experiment
-| Ranking | Score | Use Heuristic |
-| :-----: | :---: | :-----------: |
-| 78      |       |     Yes       |
+| Ranking | Score | Win | Lost | Use Heuristic |
+| :-----: | :---: | :--:| :--: | :-----------: |
+|   78    |  160  |  51 |  63  |      No       |
+|         |       |     |      |               |
 
 
 # Youtube presentation
