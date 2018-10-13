@@ -31,7 +31,9 @@ The video link below indicates the action made by the combination of Approximate
 
 ## Experiment
 | Ranking | Score | Use Heuristic |
-| ------- | ----- | ------------- |
+| :-----: | :---: | :-----------: |
+| 78      |       |     Yes       |
+
 
 # Youtube presentation
 ![One Punch's Video]()
