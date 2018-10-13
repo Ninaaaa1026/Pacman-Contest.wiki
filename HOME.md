@@ -3,7 +3,7 @@ This Wiki is an introduction to the Pacman contest project conducted by the team
 
 - [ApproximateQ method](Approximateq method)
 The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. 
-<div align=center><img width="400" height="250" src="https://qualityandinnovation.files.wordpress.com/2017/12/qlearning-eqn-feuerriegel.jpg?w=829&h=142"/></div>
+<div align=center><img width="600" height="100" src="https://qualityandinnovation.files.wordpress.com/2017/12/qlearning-eqn-feuerriegel.jpg?w=829&h=142"/></div>
 
 - [A Star method]
 
