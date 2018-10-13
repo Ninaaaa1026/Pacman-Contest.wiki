@@ -33,10 +33,10 @@ The video link below indicates the action made by the combination of Approximate
 | Ranking | Score | Win | Lost | Use Heuristic |
 | :-----: | :---: | :--:| :--: | :-----------: |
 |   78    |  160  |  51 |  63  |      No       |
-|   60    |  158  |  46 |  75  |      No       |
+|   97    |  158  |  46 |  75  |      No       |
 |   60    |  254  |  70 |  49  |      Yes      |
 
-The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. 
+The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed by the statistics, which means by applying A\* method, the runaway action is planned in advance and will not be interrupted and hesitated any more.
 
 # Youtube presentation
 ![One Punch's Video]()
