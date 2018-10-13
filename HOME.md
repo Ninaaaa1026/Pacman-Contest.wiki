@@ -29,12 +29,10 @@ As we have already mentioned that dilemma is solvable with the help of A\* heuri
 The video link below indicates the action made by the combination of ApproximateQ and A\*:
 [ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
 
+## Experiment
+
 # Youtube presentation
-
-
 ![One Punch's Video]()
-
-
 
 ## Team Members
 
