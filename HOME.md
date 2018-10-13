@@ -15,8 +15,7 @@ The Q is replaced by the weight vector *w* and feature vector *f*, for example, 
 
 - [A\* method](https://en.wikipedia.org/wiki/A*_search_algorithm)
 
-The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies'. And we set the trigger distance as -- maze distance.  
-
+The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies. And we set the trigger distance as -- maze distance. 
 
 
 
