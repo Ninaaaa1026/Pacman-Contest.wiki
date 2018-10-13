@@ -27,7 +27,7 @@ The situation is illustrated in the top left portion of the picture and the rele
 ## Improvement
 As we have already mentioned that dilemma is solvable with the help of A\* heuristic search algorithm. The ApproximateQ is no longer playing a dominant role to control the pacman to run back, the `runaway` action is trigger by the distance of the enemy, once pacman senses the clue of enemies, A\* steps in and would find out an optimal path for our agents. 
 
-Furthermore, we implement `inCorner`features to disencourage pacman to go to the corner. It will be prefer to go other places other than corners to eat beans.
+Furthermore, we implement `inCorner`features to discourage pacman to go to the corner. It will be prefer to go other places other than corners to eat beans.
 
 The video link below indicates the action made by the combination of ApproximateQ and A\*:
 ![ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
