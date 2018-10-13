@@ -3,8 +3,14 @@ This Wiki is an introduction to the Pacman contest project conducted by the team
 
 - [ApproximateQ method](Approximateq method)
 The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. 
-![avatar](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png =200x100)
+![avatar](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:class="img-responsive"}
+![avatar](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:height="50%" width="50%"}
+![avatar](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:height="100px" width="400px"}
 
+作者：朱凯
+链接：https://www.zhihu.com/question/23378396/answer/234858357
+来源：知乎
+著作权归作者所有。商业转载请联系作者获得授权，非商业转载请注明出处。
 - [A Star method]
 
 - [Offense](Offense)
