@@ -10,7 +10,7 @@ Now, it is the time to talk about the reason why we are using in this project. T
 1. It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
 2. It takes less time to backpropagation and will not be time-out when put it in the test.
 3. It inherits the characteristics of Q-learning.
-
+![Screen_Shot_2018-10-13_at_17.06.46_PM](/uploads/0b0d5d7ccb87d9762722240462f27749/Screen_Shot_2018-10-13_at_17.06.46_PM.png)
 
 
 - [A Star method]
