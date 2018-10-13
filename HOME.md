@@ -2,7 +2,8 @@
 This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
 - [ApproximateQ method](Approximateq method)
-The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. \\(x=\frac{-b\pm\sqrt{b^2-4ac}}{2a}\\)
+The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. $$\frac{7x+5}{1+y^2}$$
+\\(l(x_i) = - \log_2 P(x_i)\\)
 
 
 - [A Star method]
