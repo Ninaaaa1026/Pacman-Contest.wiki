@@ -7,19 +7,19 @@ This Wiki is an introduction to the Pacman contest project conducted by the team
 To introduce the *ApproximateQ* method, it is necessary to understand the mechanism of the Q learning formula as *ApproximateQ* is the derived version.The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. And the detailed original formula is given below for the purpose of comparison with *approximateQ*:
 <div align=center><img width="320" height="50" src="/uploads/6026d45464dc7ca84d91c80392ab85fd/Screen_Shot_2018-10-13_at_17.13.21_PM.png"/></div>
 Now, it is the time to talk about the reason why we are using in this project. The advantage of adapting this particular method is due to the following points:
-1.It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
-2.It takes less time to backpropagation and will not be time-out when put it in the test.
-3.It inherits the characteristics of Q-learning.
+1. It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
+2. It takes less time to backpropagation and will not be time-out when put it in the test.
+3. It inherits the characteristics of Q-learning.
 The formula is appended below:
 <div align=center><img width="400" height="45" src="/uploads/0b0d5d7ccb87d9762722240462f27749/Screen_Shot_2018-10-13_at_17.06.46_PM.png"/></div>
 The Q is replaced by the weight vector *w* and feature vector *f*, for example, in our project, 'chaseEnemyValue', 'capsuleValue', 'successorScore' and so on are the features we decide to choose after several trials. The weight will be updated for each state and the best action will be selected for the pacman agent. 
 
 - [A\* method](https://en.wikipedia.org/wiki/A*_search_algorithm)
 
-The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies. And we set the trigger distance as -- maze distance. 
+The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies. And we set the trigger distance as -- maze distance. In normal cases, it can run away from the dangerous state. The goal is to return to my own territory when sensing an enemy.
 
 ## Challenge
-Q-learning is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. 
+Q-learning is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. The intuition is simple as if pacman gets out of the corner, the distance between it and enemy is getting much closer than in the corner's. Therefore, to avoid the similar the dilemma, A\* is used to enhance its ability to run away from the enemy.
 
 
 # Youtube presentation
