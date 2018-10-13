@@ -36,7 +36,7 @@ The video link below indicates the action made by the combination of Approximate
 |   97    |  158  |  46 |  75  |      No       |
 |   60    |  254  |  70 |  49  |      Yes      |
 
-The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed by the statistics, which means by applying A\* method, the runaway action is planned in advance and will not be interrupted and hesitated any more.
+The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed, which means by applying A\* method, the runaway action is planned optimally and will not be interrupted and hesitated any more. Therefore, in normal cases, it can bring the beans back to its home safely.
 
 # Youtube presentation
 ![One Punch's Video]()
