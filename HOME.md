@@ -4,7 +4,7 @@ This Wiki is an introduction to the Pacman contest project conducted by the team
 - [ApproximateQ method](https://en.wikipedia.org/wiki/Q-learning)
 
 To introduce the *ApproximateQ* method, it is necessary to understand the mechanism of the Q learning formula as *ApproximateQ* is the derived version.The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. And the detailed original formula is given below for the purpose of comparison with *approximateQ*:
-<div align=center><img width="380" height="50" src="/uploads/6026d45464dc7ca84d91c80392ab85fd/Screen_Shot_2018-10-13_at_17.13.21_PM.png"/></div>
+<div align=center><img width="320" height="50" src="/uploads/6026d45464dc7ca84d91c80392ab85fd/Screen_Shot_2018-10-13_at_17.13.21_PM.png"/></div>
 
 Now, it is the time to talk about the reason why we are using in this project. The advantage of adapting this particular method is due to the following points:
 1. It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
