@@ -24,7 +24,8 @@ The situation is illustrated in the top left portion of the picture and the rele
 <div align=center><img width="800" height="450" src="/uploads/e9de6d6430383ad48fd82e6bece261ad/Screen_Shot_2018-10-13_at_17.54.40_PM.png"/></div>
 [ApproximateQ method without A\*](https://en.wikipedia.org/wiki/Q-learning)
 
-
+## Improvement
+As we have already mentioned that dilemma is solvable with the help of A\* heuristic search algorithm. The ApproximateQ is no longer playing a dominant role to control the pacman to run back, the `runaway` action is trigger by the distance of the enemy, once pacman sense the clue of enemies, A\* steps in and would find out an optimal path for our agents. 
 
 # Youtube presentation
 
