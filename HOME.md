@@ -14,11 +14,9 @@ The formula is appended below:
 The Q is replaced by the weight vector *w* and feature vector *f*, for example, in our project, 'chaseEnemyValue', 'capsuleValue', 'successorScore' and so on are the features we decide to choose after several trials. The weight will be updated for each state and the best action will be selected for the pacman agent. 
 
 - [A\* method](https://en.wikipedia.org/wiki/A*_search_algorithm)
-The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. 
 
-- [Offense](Offense)
+The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies'. And we set the trigger distance as -- maze distance.  
 
-- [Defense](Defense)
 
 
 
