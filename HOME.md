@@ -1,15 +1,15 @@
 # UoM COMP90054 Contest Project
 This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
-- [ApproximateQ method](Approximateq method)
+- [ApproximateQ method](https://en.wikipedia.org/wiki/Q-learning)
 
-To introduce the *ApproximateQ* method, it is necessary to understand the mechanism of the Q learning formula as *ApproximateQ* is the derived version.
- 
-The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. And the detailed original formula is given below:
+To introduce the *ApproximateQ* method, it is necessary to understand the mechanism of the Q learning formula as *ApproximateQ* is the derived version.The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. And the detailed original formula is given below:
 <div align=center><img width="600" height="100" src="https://qualityandinnovation.files.wordpress.com/2017/12/qlearning-eqn-feuerriegel.jpg?w=829&h=142"/></div>
 
-Now, it is the time to talk about the method we are using in the project. The advantage of adapting this particular one is due to the following points:
+Now, it is the time to talk about the reason why we are using in this project. The advantage of adapting this particular method is due to the following points:
 1. It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
+2. It takes less time to backpropagation and will not be time-out when put it in the test.
+
 
 
 - [A Star method]
