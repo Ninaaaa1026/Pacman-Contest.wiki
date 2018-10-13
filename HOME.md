@@ -7,10 +7,12 @@ To introduce the *ApproximateQ* method, it is necessary to understand the mechan
 <div align=center><img width="320" height="50" src="/uploads/6026d45464dc7ca84d91c80392ab85fd/Screen_Shot_2018-10-13_at_17.13.21_PM.png"/></div>
 
 Now, it is the time to talk about the reason why we are using in this project. The advantage of adapting this particular method is due to the following points:
-1. It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
-2. It takes less time to backpropagation and will not be time-out when put it in the test.
-3. It inherits the characteristics of Q-learning.
+1.It effectively avoid exponential increase in the number of state space and no need to have a **Q-table** to store the values for each state and action. 
+2.It takes less time to backpropagation and will not be time-out when put it in the test.
+3.It inherits the characteristics of Q-learning.
+The formula is appended below:
 <div align=center><img width="400" height="45" src="/uploads/0b0d5d7ccb87d9762722240462f27749/Screen_Shot_2018-10-13_at_17.06.46_PM.png"/></div>
+The Q is replaced by the weight vector *w* and feature vector *f*, for example, in our project,  
 
 
 - [A Star method]
