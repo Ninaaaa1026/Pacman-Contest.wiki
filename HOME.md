@@ -26,6 +26,9 @@ The situation is illustrated in the top left portion of the picture and the rele
 
 ## Improvement
 As we have already mentioned that dilemma is solvable with the help of A\* heuristic search algorithm. The ApproximateQ is no longer playing a dominant role to control the pacman to run back, the `runaway` action is trigger by the distance of the enemy, once pacman senses the clue of enemies, A\* steps in and would find out an optimal path for our agents. 
+
+Furthermore, we implement `inCorner`features to disencourage pacman to go to the corner. It will be prefer to go other places other than corners to eat beans.
+
 The video link below indicates the action made by the combination of ApproximateQ and A\*:
 [ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
 
@@ -36,7 +39,7 @@ The video link below indicates the action made by the combination of Approximate
 |   97    |  158  |  46 |  75  |      No       |
 |   60    |  254  |  70 |  49  |      Yes      |
 
-The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed, which means by applying A\* method, the runaway action is planned optimally and will not be interrupted and hesitated any more. Therefore, in normal cases, it can bring the beans back to its home safely.
+The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed, which means by applying A\* method, the runaway action is planned optimally and will not be interrupted and hesitated any more. Therefore, in normal cases, it can bring the beans back to its home safely. It is also shown when it competes with baseline team, when our agents get chased by the enemies, it will return to our territory immediately. In terms of corner's situation, our pacman agent is becoming more conscious in order not to be caught unfortunately. 
 
 # Youtube presentation
 ![One Punch's Video]()
