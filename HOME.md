@@ -19,7 +19,7 @@ The Q is replaced by the weight vector *w* and feature vector *f*, for example, 
 The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies. And we set the trigger distance as -- maze distance. In normal cases, it can run away from the dangerous state. The goal is to return to my own territory when sensing an enemy.
 
 ## Challenge
-Q-learning is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. The intuition is simple as if pacman gets out of the corner, the distance between it and enemy is getting much closer than in the corner's. Therefore, to avoid the similar the dilemma, A\* is used to enhance its ability to run away from the enemy.
+Q-learning is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. The intuition is simple as if pacman gets out of the corner, the distance between it and enemy is getting much closer than in the corner's. Therefore, to avoid the similar the dilemma, A\* is used to enhance its ability to run away from the enemy. By setting a reasonable trigger distance, pacman agent is able to use the path back to home directly rather than the difficult choice made for pacman by the ApproximateQ method.
 
 
 # Youtube presentation
