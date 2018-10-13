@@ -1,6 +1,7 @@
 # UoM COMP90054 Contest Project
 This Wiki is an introduction to the Pacman contest project conducted by the team ONE PUNCH. There are two strategies and two main computational approaches in our solutions:
 
+## Algorithm
 - [ApproximateQ method](https://en.wikipedia.org/wiki/Q-learning)
 
 To introduce the *ApproximateQ* method, it is necessary to understand the mechanism of the Q learning formula as *ApproximateQ* is the derived version.The main actions of the pacman agent are computed by the Q-learning values, and the best action is chosen by referencing the highest values. And the detailed original formula is given below for the purpose of comparison with *approximateQ*:
@@ -17,6 +18,8 @@ The Q is replaced by the weight vector *w* and feature vector *f*, for example, 
 
 The A\* search algorithm is used for the agent to run back to home when there is a potential enemy nearby. The heuristic function of A\* takes the negative minimum distance between our agent and enemies. And we set the trigger distance as -- maze distance. 
 
+## Challenge
+Q-learning is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. 
 
 
 # Youtube presentation
