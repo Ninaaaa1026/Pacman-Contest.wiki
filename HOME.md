@@ -32,7 +32,7 @@ The video link below indicates the action made by the combination of Approximate
 # Youtube presentation
 
 
-![One Punch's Video](https://youtu.be/Ue83QkbRlZk)
+![One Punch's Video]()
 
 
 
