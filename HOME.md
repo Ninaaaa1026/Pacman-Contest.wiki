@@ -20,7 +20,7 @@ The A\* search algorithm is used for the agent to run back to home when there is
 
 ## Challenge
 ApproximateQ is only implemented in the first place, it easily causes the pacman agent to stuck in the corner when the enemy is approaching as pacman senses the situation and it is not willing to get out of the corner. The intuition is simple as if pacman gets out of the corner, the distance between it and enemy is getting much closer than in the corner's. Therefore, to avoid the similar the dilemma, A\* is used to enhance its ability to run away from the enemy. By setting a reasonable trigger distance, pacman agent is able to use the path back to home directly rather than the difficult choices made for pacman by the ApproximateQ method.
-<div align=center><img width="1000" height="700" src="/uploads/e9de6d6430383ad48fd82e6bece261ad/Screen_Shot_2018-10-13_at_17.54.40_PM.png"/></div>
+<div align=center><img width="800" height="600" src="/uploads/e9de6d6430383ad48fd82e6bece261ad/Screen_Shot_2018-10-13_at_17.54.40_PM.png"/></div>
 
 
 
