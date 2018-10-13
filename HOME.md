@@ -6,6 +6,7 @@ The main actions of the pacman agent are computed by the Q-learning values, and 
 ![](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:class="img-responsive"}
 ![](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:height="50%" width="50%"}
 ![](https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png){:height="100px" width="100px"}
+<div align=center><img width="200" height="150" src="https://cdn-images-1.medium.com/max/2000/1*jmcVWHHbzCxDc-irBy9JTw.png"/></div>
 
 - [A Star method]
 
