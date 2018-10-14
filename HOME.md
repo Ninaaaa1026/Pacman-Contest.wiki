@@ -29,8 +29,8 @@ As we have already mentioned that dilemma is solvable with the help of A\* heuri
 
 Furthermore, we implement `inCorner`features to discourage pacman to go to the corner. It will be prefer to go other places other than corners to eat beans.
 
-The video link below indicates the action made by the combination of ApproximateQ and A\*:
-[ApproximateQ method with A\*](https://youtu.be/Ue83QkbRlZk)
+The video link below indicates the action made by the combination of ApproximateQ and A\*.
+[ApproximateQ method with A\*](https://youtu.be/7Rkp4j6deHs)
 
 ## Experiment
 | Ranking | Score | Win | Lost | Use Heuristic |
