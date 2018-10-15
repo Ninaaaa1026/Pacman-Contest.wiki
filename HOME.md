@@ -33,11 +33,11 @@ The video link below indicates the action made by the combination of Approximate
 [ApproximateQ method with A\*](https://youtu.be/7Rkp4j6deHs)
 
 ## Experiment
-| Ranking | Score | Win | Lost | Use Heuristic |
-| :-----: | :---: | :--:| :--: | :-----------: |
-|   78    |  160  |  51 |  63  |      No       |
-|   97    |  158  |  46 |  75  |      No       |
-|   60    |  254  |  70 |  49  |      Yes      |
+| Ranking | Score | Win | Lost | Use Heuristic | Basic | Medium | Top |
+| :-----: | :---: | :--:| :--: | :-----------: |   :-: |  :-:   | :-: |
+|   78    |  160  |  51 |  63  |      No       |   Yes |  No    |  No |
+|   97    |  158  |  46 |  75  |      No       |   Yes |  No    |  No |
+|   96    |  254  |  70 |  49  |      Yes      |   Yes |  Yes   |  No |
 
 The statistics above demonstrates the result get enhanced as long as the heuristic A\* is applied additionally.The score increases along with the win times. The improved performance is proofed, which means by applying A\* method, the runaway action is planned optimally and will not be interrupted and hesitated any more. Therefore, in normal cases, it can bring the beans back to its home safely. It is also shown when it competes with baseline team, when our agents get chased by the enemies, it will return to our territory immediately. In terms of corner's situation, our pacman agent is becoming more conscious in order not to be caught in the corner. 
 
